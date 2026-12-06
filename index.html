@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishin Raj Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a student freelancer who ships, not a corporate studio
+   IDEA a measuring ruler (Ruler Explains) + a live terminal: work you can measure
+   PICTURE a terminal running a lead scraper, rows landing in a table, on an orange field
+   COLOUR white ground, black ink, one big field of signal orange, ruler yellow as support
+   TYPE Space Grotesk 700 display + Inter text, JetBrains Mono only inside the terminal
+   LAYOUT laptop: name across the top, terminal full width beneath on the orange field; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#111111,#f3f1ec);--soft:light-dark(#55524c,#b9b5ad);--line:light-dark(#e4e1da,#2b2a28);--or:#ff5b2e;--orInk:#1a0a04;--yel:light-dark(#ffe28a,#e9c860);--card:light-dark(#faf8f3,#18181a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:14px max(5vw,16px);max-width:none}
+.logo{font:700 18px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+.logo b{display:inline-block;width:12px;height:12px;background:var(--or);margin-right:8px}
+nav a.l{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}
+nav a.l:hover{text-decoration:underline;text-underline-offset:4px}
+nav a.cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:9px 16px;font-weight:600;font-size:15px;border-radius:999px}
+@media(max-width:600px){nav a.l{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><b></b>Rishin Raj</a>
+  <a class="l" href="#services">Services</a>
+  <a class="l" href="#work">Work</a>
+  <a class="l" href="#channel">Channel</a>
+  <a class="l" href="#skills">Skills</a>
+  <a class="cta" href="#contact">Hire me</a>
+</div></nav>
+
+<style>
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero h1{font-size:clamp(46px,8vw,96px)}
+.hero p{font-size:clamp(17px,1.6vw,20px);margin:0;color:var(--soft);max-width:34em}
+.hero p strong{color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.facts span{border:1px solid var(--line);padding:5px 12px;border-radius:999px;font-size:14px;white-space:nowrap}
+@media(max-width:760px){.hero .top{grid-template-columns:1fr}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <h1>Rishin Raj</h1>
+    <div>
+      <p>I write <strong>Python that scrapes, automates and cleans data</strong>, build small web apps, and explain tech on YouTube as Ruler Explains.</p>
+      <div class="facts"><span>B.Tech CSE, 2028</span><span>Kerala, India</span><span>Open to freelance</span></div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.stage{background:var(--or);margin-top:clamp(28px,4vw,48px);padding:clamp(24px,4vw,48px) max(5vw,16px) 0;position:relative}
+.term{max-width:1240px;margin:0 auto;background:#141414;color:#e9e6df;border-radius:14px 14px 0 0;box-shadow:0 -1px 0 #000 inset;overflow:hidden;font:14px/1.6 "JetBrains Mono",ui-monospace,monospace}
+.tbar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#202020;color:#9c978e;font-size:13px}
+.tbar i{width:12px;height:12px;border-radius:50%;background:#444}.tbar i:nth-child(1){background:#ff5f57}.tbar i:nth-child(2){background:#febc2e}.tbar i:nth-child(3){background:#28c840}
+.tbar span{margin-left:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tbody{padding:18px 20px 8px}
+.cmd{overflow-wrap:anywhere}.cmd b{color:#ff8a66;font-weight:600}.ok{color:#7ee2a0}.dim{color:#8a857c}
+.tscroll{overflow-x:auto;margin:12px -20px 0;padding:0 20px 18px}
+.tt{border-collapse:collapse;width:100%;min-width:560px;font-size:13px}
+.tt th{text-align:left;color:#ffe28a;font-weight:600;padding:6px 10px;border-bottom:1px solid #333;white-space:nowrap}
+.tt td{padding:6px 10px;border-bottom:1px solid #262626;white-space:nowrap}
+.tt td.n{text-align:right}
+.tt tr{animation:land .5s both}
+@keyframes land{from{opacity:0;transform:translateY(6px)}}
+.cur{display:inline-block;width:9px;height:16px;background:#e9e6df;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.note{max-width:1240px;margin:0 auto;color:var(--orInk);font-size:13px;padding:10px 2px}
+.ruler{height:34px;background:var(--yel) repeating-linear-gradient(90deg,#1a1a1a 0 1px,transparent 1px 12px) bottom/100% 10px no-repeat;position:relative}
+.ruler::after{content:"";position:absolute;inset:auto 0 0;height:18px;background:repeating-linear-gradient(90deg,#1a1a1a 0 2px,transparent 2px 60px)}
+</style>
+<section class="stage" aria-label="Lead scraper demo">
+  <div class="term">
+    <div class="tbar"><i></i><i></i><i></i><span>~/gigs/leads — python</span></div>
+    <div class="tbody">
+      <div class="cmd"><span class="dim">$</span> python <b>scrape_leads.py</b> --city "Kochi" --category "dental clinics" --out leads.csv</div>
+      <div class="ok">✓ 4 pages crawled · 48 businesses found · duplicates removed · saved leads.csv</div>
+      <div class="tscroll">
+        <table class="tt"><thead><tr><th>Business</th><th>Area</th><th>Phone</th><th>Rating</th><th>Website</th></tr></thead>
+        <tbody id="rows"></tbody></table>
+      </div>
+      <div><span class="dim">$</span> <span class="cur"></span></div>
+    </div>
+  </div>
+  <div class="note">Sample output with made-up businesses, showing the kind of lead list I deliver.</div>
+</section>
+<div class="ruler" aria-hidden="true"></div>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.svc article{border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--card);display:flex;flex-direction:column;gap:10px}
+.svc h3{font-size:22px}
+.svc p{margin:0;color:var(--soft)}
+.svc ul{margin:4px 0 0;padding-left:18px}
+.svc li{margin:3px 0}
+.tag{align-self:flex-start;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+.head p{margin:0;color:var(--soft);max-width:36em}
+@media(max-width:900px){.svc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <div class="head"><h2>What I can do for you</h2><p>Small, clear jobs done properly. You get clean files, a short note on how it works, and a fix if something breaks.</p></div>
+  <div class="svc">
+    <article><span class="tag">Most asked</span><h3>Web scraping & lead lists</h3><p>Business directories, listings and public pages turned into a tidy spreadsheet.</p>
+      <ul><li>Names, phones, areas, ratings, websites</li><li>Deduplicated CSV or Excel</li><li>Re-runnable script if you want updates</li></ul></article>
+    <article><span class="tag">Save hours</span><h3>Python automation</h3><p>Boring repeat tasks handed to a script.</p>
+      <ul><li>File renaming, sorting and merging</li><li>Excel / CSV cleanup and reports</li><li>Simple bots and scheduled jobs</li></ul></article>
+    <article><span class="tag">AI work</span><h3>AI training & evaluation</h3><p>Careful human judgement for AI teams.</p>
+      <ul><li>Rating and comparing model responses</li><li>Fact-checking and data annotation</li><li>Python and code-related tasks</li></ul></article>
+  </div>
+</div></section>
+
+<style>
+#work{background:var(--card);border-block:1px solid var(--line)}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.p{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.p .art{height:150px;position:relative;overflow:hidden}
+.p .art svg{position:absolute;inset:0;width:100%;height:100%}
+.p .tx{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.p h3{font-size:22px}
+.p p{margin:0;color:var(--soft)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.stack span{font-size:13px;border:1px solid var(--line);padding:2px 9px;border-radius:6px;white-space:nowrap}
+.live{color:#0a7a3d;font-weight:600;font-size:14px}
+@media(max-width:760px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><h2>Things I've built</h2><p>Real projects, shipped and in use.</p></div>
+  <div class="proj">
+    <article class="p">
+      <div class="art" style="background:var(--or)"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle cx="200" cy="150" r="120" fill="#1a1a1a"/><circle cx="200" cy="150" r="96" fill="#ffe28a"/>
+        <g id="wheel"></g><circle cx="200" cy="150" r="22" fill="#1a1a1a"/><path d="M200 18l10 20h-20z" fill="#fff"/></svg></div>
+      <div class="tx"><span class="live">● Live on Embarko</span><h3>PYQ Roulette</h3>
+        <p>A study app that serves up previous-year exam questions at random, so revision feels less like a chore. My entry for the Embarko Student Challenge, built and deployed end to end.</p>
+        <div class="stack"><span>JavaScript</span><span>Web app</span><span>Deployment</span></div></div>
+    </article>
+    <article class="p">
+      <div class="art" style="background:#141414"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="grid"></svg></div>
+      <div class="tx"><h3>Directory lead scraper</h3>
+        <p>Pulls business listings for any city and category into a clean, deduplicated spreadsheet. It's the engine behind my lead-list service.</p>
+        <div class="stack"><span>Python</span><span>Requests / BeautifulSoup</span><span>pandas</span></div></div>
+    </article>
+    <article class="p">
+      <div class="art" style="background:var(--yel)"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="70" y="24" width="260" height="150" rx="10" fill="#1a1a1a"/><rect x="82" y="44" width="236" height="130" fill="#fff"/>
+        <circle cx="86" cy="34" r="3" fill="#ff5f57"/><circle cx="96" cy="34" r="3" fill="#febc2e"/><circle cx="106" cy="34" r="3" fill="#28c840"/>
+        <rect x="82" y="44" width="236" height="56" fill="#ff5b2e"/><circle cx="270" cy="72" r="16" fill="#ffe28a"/>
+        <rect x="100" y="62" width="110" height="10" rx="5" fill="#fff"/><rect x="100" y="80" width="70" height="7" rx="3.5" fill="#ffd2c4"/>
+        <rect x="100" y="114" width="60" height="40" rx="4" fill="#eee"/><rect x="170" y="114" width="60" height="40" rx="4" fill="#eee"/><rect x="240" y="114" width="60" height="40" rx="4" fill="#eee"/></svg></div>
+      <div class="tx"><h3>Custom animated websites</h3>
+        <p>Personal, cinematic one-page sites built as gifts, with scroll animations and custom styling, hosted free on GitHub Pages.</p>
+        <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div></div>
+    </article>
+    <article class="p">
+      <div class="art" style="background:#1a1a1a"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="120" y="30" width="160" height="96" rx="20" fill="#ff5b2e"/><path d="M186 58v40l36-20z" fill="#fff"/>
+        <rect x="0" y="134" width="400" height="16" fill="#ffe28a"/><g fill="#1a1a1a" id="ticks"></g></svg></div>
+      <div class="tx"><h3>Explainer video pipeline</h3>
+        <p>Full production for educational videos: research, script, voiceover, timestamped transcript and 2D doodle-style visuals. Example: "Why Your Brain Still Thinks You're Being Hunted".</p>
+        <div class="stack"><span>Scripting</span><span>Voiceover</span><span>Editing</span></div></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px;align-items:center}
+.ch p{color:var(--soft);margin:14px 0 0}
+.bars{display:grid;gap:18px}
+.bar .lb{display:flex;justify-content:space-between;gap:12px;font-weight:600;margin-bottom:6px}
+.bar .lb span:last-child{white-space:nowrap;font-family:"Space Grotesk",sans-serif;font-size:20px}
+.bar .tr{height:26px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar .fl{height:100%;background:var(--or) repeating-linear-gradient(90deg,transparent 0 11px,rgba(0,0,0,.25) 11px 12px)}
+.bar small{color:var(--soft);font-size:13px}
+@media(max-width:760px){.ch{grid-template-columns:1fr}}
+</style>
+<section class="band" id="channel"><div class="wrap ch">
+  <div><h2>Ruler Explains</h2>
+    <p>My YouTube channel, where I break down science and tech in plain language. Two videos have crossed 70,000 views each, so I know how to package an idea so people actually click and watch.</p></div>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<style>
+#skills{background:var(--ink);color:var(--bg)}
+#skills h2{color:var(--bg)}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.sk h3{font-size:18px;margin-bottom:10px;color:var(--or)}
+.sk ul{list-style:none;margin:0;padding:0}
+.sk li{padding:7px 0;border-top:1px solid color-mix(in srgb,var(--bg) 18%,transparent)}
+.sk li em{font-style:normal;opacity:.65;font-size:14px}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2>Toolbox</h2>
+  <div class="sk">
+    <div><h3>Code</h3><ul><li>Python <em>· main language</em></li><li>JavaScript</li><li>HTML & CSS</li><li>RISC-V assembly <em>· learning</em></li></ul></div>
+    <div><h3>Data</h3><ul><li>Web scraping</li><li>pandas, CSV & Excel</li><li>Apache Cassandra</li><li>Data cleaning</li></ul></div>
+    <div><h3>Tools</h3><ul><li>Git & GitHub Pages</li><li>MATLAB / Simulink</li><li>AI assistants for research</li><li>Video editing</li></ul></div>
+    <div><h3>Working style</h3><ul><li>Clear updates</li><li>Fast turnaround</li><li>~10 hrs/week available</li><li>Fluent English</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--or);color:var(--orInk)}
+.ct{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+#contact h2{font-size:clamp(34px,5vw,56px)}
+#contact p{margin:14px 0 0;font-size:18px;max-width:30em}
+.links{display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;color:#111;text-decoration:none;padding:16px 20px;border-radius:10px;font-weight:600;min-height:44px}
+.links a span:last-child{color:#666;font-weight:400;font-size:14px;overflow-wrap:anywhere;text-align:right}
+.links a:hover,.links a:focus-visible{outline:3px solid #111;outline-offset:2px}
+.ph{font-size:13px;margin-top:10px;opacity:.8}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact"><div class="wrap ct">
+  <div><h2>Got a list to build or a task to automate?</h2>
+    <p>Tell me what you need in a line or two. I'll reply with how I'd do it, a price and a delivery date.</p></div>
+  <div>
+    <div class="links">
+      <a href="mailto:rajrishin33@gmail.com"><span>Email</span><span>rajrishin33@gmail.com</span></a>
+      <a href="https://www.fiverr.com/s/50ANaYz"><span>Fiverr</span><span>View my gigs</span></a>
+      <a href="https://github.com/RULAAAA-idk"><span>GitHub</span><span>github.com/RULAAAA-idk</span></a>
+      <a href="https://www.youtube.com/@rulahhhh12"><span>YouTube</span><span>Ruler Explains</span></a>
+    </div>
+  </div>
+</div></section>
+<footer><span>© 2026 Rishin Raj</span><span>Built by hand, hosted on GitHub Pages</span></footer>
+
+<script>
+{
+const leads=[
+ ["Smile Arc Dental","Kakkanad","+91 98470 xx214","4.7","smilearc.in"],
+ ["Pearl Line Clinic","Edappally","+91 94460 xx881","4.5","—"],
+ ["Bright Tooth Care","Vyttila","+91 98950 xx302","4.8","brighttooth.co"],
+ ["Kochi Dental Studio","Panampilly Nagar","+91 81290 xx577","4.6","kochidental.in"],
+ ["Molar & More","Palarivattom","+91 70120 xx049","4.3","—"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('rows').innerHTML=leads.map((r,i)=>`<tr style="animation-delay:${.25+i*.18}s">${r.map((c,j)=>`<td${j===3?' class="n"':''}>${esc(c)}${j===3?' ★':''}</td>`).join('')}</tr>`).join('');
+
+const vids=[["Most-watched video",83000],["Second most-watched",70000]];
+const mx=90000;
+document.getElementById('bars').innerHTML=vids.map(([n,v])=>`<div class="bar"><div class="lb"><span>${n}</span><span>${(v/1000).toFixed(0)}K views</span></div><div class="tr"><div class="fl" style="width:${v/mx*100}%"></div></div></div>`).join('')+'<small>Approximate view counts for the two top videos on the channel.</small>';
+
+let w='';for(let i=0;i<12;i++){const a=i*30*Math.PI/180;w+=`<line x1="200" y1="150" x2="${200+96*Math.sin(a)}" y2="${150-96*Math.cos(a)}" stroke="#1a1a1a" stroke-width="3"/>`;}
+document.getElementById('wheel').innerHTML=w;
+
+let g='',s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+for(let r=0;r<6;r++)for(let c=0;c<10;c++){const x=14+c*38,y=12+r*22,wd=18+rnd()*14;g+=`<rect x="${x}" y="${y}" width="${wd}" height="8" rx="4" fill="${r===0?'#ffe28a':(rnd()<.12?'#ff5b2e':'#3a3a3a')}"/>`;}
+document.getElementById('grid').innerHTML=g;
+
+let t='';for(let i=0;i<=400;i+=10)t+=`<rect x="${i}" y="134" width="1.5" height="${i%50===0?10:5}"/>`;
+document.getElementById('ticks').innerHTML=t;
+}
+</script>
+</body>
+</html>
