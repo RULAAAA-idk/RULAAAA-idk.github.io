@@ -42,7 +42,7 @@ nav a.cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:9px
 <nav><div class="wrap">
   <a class="logo" href="#top"><b></b>Rishin Raj</a>
   <a class="l" href="#services">Services</a>
-  <a class="l" href="#work">Work</a>
+  <a class="l" href="#work">Projects</a>
   <a class="l" href="#channel">Channel</a>
   <a class="l" href="#skills">Skills</a>
   <a class="cta" href="#contact">Hire me</a>
@@ -62,47 +62,69 @@ nav a.cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:9px
   <div class="top">
     <h1>Rishin Raj</h1>
     <div>
-      <p>I write <strong>Python that scrapes, automates and cleans data</strong>, build small web apps, and explain tech on YouTube as Ruler Explains.</p>
-      <div class="facts"><span>B.Tech CSE, 2028</span><span>Kerala, India</span><span>Open to freelance</span></div>
+      <p>I <strong>design and build fast, good-looking websites</strong> for small businesses, creators and students. I code them by hand, make them work on phones, and put them live.</p>
+      <div class="facts"><span>Web developer</span><span>B.Tech CSE, 2028</span><span>Kerala, India</span><span>Open to freelance</span></div>
     </div>
   </div>
 </div></header>
 
 <style>
 .stage{background:var(--or);margin-top:clamp(28px,4vw,48px);padding:clamp(24px,4vw,48px) max(5vw,16px) 0;position:relative}
-.term{max-width:1240px;margin:0 auto;background:#141414;color:#e9e6df;border-radius:14px 14px 0 0;box-shadow:0 -1px 0 #000 inset;overflow:hidden;font:14px/1.6 "JetBrains Mono",ui-monospace,monospace}
-.tbar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#202020;color:#9c978e;font-size:13px}
+.dev{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);border-radius:14px 14px 0 0;overflow:hidden;background:#141414}
+.tbar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#202020;color:#9c978e;font-size:13px;grid-column:1/-1}
 .tbar i{width:12px;height:12px;border-radius:50%;background:#444}.tbar i:nth-child(1){background:#ff5f57}.tbar i:nth-child(2){background:#febc2e}.tbar i:nth-child(3){background:#28c840}
 .tbar span{margin-left:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tbody{padding:18px 20px 8px}
-.cmd{overflow-wrap:anywhere}.cmd b{color:#ff8a66;font-weight:600}.ok{color:#7ee2a0}.dim{color:#8a857c}
-.tscroll{overflow-x:auto;margin:12px -20px 0;padding:0 20px 18px}
-.tt{border-collapse:collapse;width:100%;min-width:560px;font-size:13px}
-.tt th{text-align:left;color:#ffe28a;font-weight:600;padding:6px 10px;border-bottom:1px solid #333;white-space:nowrap}
-.tt td{padding:6px 10px;border-bottom:1px solid #262626;white-space:nowrap}
-.tt td.n{text-align:right}
-.tt tr{animation:land .5s both}
-@keyframes land{from{opacity:0;transform:translateY(6px)}}
-.cur{display:inline-block;width:9px;height:16px;background:#e9e6df;vertical-align:-3px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
+.code{margin:0;padding:18px 20px;color:#e9e6df;font:13px/1.7 "JetBrains Mono",ui-monospace,monospace;overflow-x:auto;white-space:pre;border-right:1px solid #2a2a2a}
+.code .t{color:#ff8a66}.code .a{color:#ffe28a}.code .v{color:#7ee2a0}.code .c{color:#7d786f}.code .p{color:#9fc6ff}
+.code .ln{color:#555;display:inline-block;width:2.2em;user-select:none}
+.prev{background:#fff;color:#1d1a16;display:flex;flex-direction:column;min-height:360px}
+.url{margin:10px;padding:6px 12px;background:#f1efe9;border-radius:999px;font-size:13px;color:#666;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site{flex:1;display:grid;grid-template-rows:auto 1fr;font-family:"Space Grotesk",sans-serif}
+.snav{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;font-size:14px;font-weight:700}
+.snav span:last-child{font-weight:500;color:#555;font-family:Inter,sans-serif;font-size:13px}
+.shero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:16px;align-items:center;padding:16px 20px 22px;background:#2d5b3f;color:#fff8ea}
+.shero h3{font-size:clamp(24px,3vw,36px);line-height:1.02}
+.shero p{margin:8px 0 14px;font:14px/1.5 Inter,sans-serif;opacity:.85}
+.shero b{display:inline-block;background:#ffcf5c;color:#2d2410;padding:8px 14px;border-radius:999px;font:600 14px Inter,sans-serif}
+.shero svg{width:100%;height:auto;max-height:180px}
+.shero,.shero *{animation:rise .7s both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
 .note{max-width:1240px;margin:0 auto;color:var(--orInk);font-size:13px;padding:10px 2px}
 .ruler{height:34px;background:var(--yel) repeating-linear-gradient(90deg,#1a1a1a 0 1px,transparent 1px 12px) bottom/100% 10px no-repeat;position:relative}
 .ruler::after{content:"";position:absolute;inset:auto 0 0;height:18px;background:repeating-linear-gradient(90deg,#1a1a1a 0 2px,transparent 2px 60px)}
+@media(max-width:760px){.dev{grid-template-columns:1fr}.code{border-right:0;border-bottom:1px solid #2a2a2a;max-height:230px}}
+@media(max-width:420px){.shero{grid-template-columns:1fr}.shero svg{max-height:120px}}
 </style>
-<section class="stage" aria-label="Lead scraper demo">
-  <div class="term">
-    <div class="tbar"><i></i><i></i><i></i><span>~/gigs/leads — python</span></div>
-    <div class="tbody">
-      <div class="cmd"><span class="dim">$</span> python <b>scrape_leads.py</b> --city "Kochi" --category "dental clinics" --out leads.csv</div>
-      <div class="ok">✓ 4 pages crawled · 48 businesses found · duplicates removed · saved leads.csv</div>
-      <div class="tscroll">
-        <table class="tt"><thead><tr><th>Business</th><th>Area</th><th>Phone</th><th>Rating</th><th>Website</th></tr></thead>
-        <tbody id="rows"></tbody></table>
+<section class="stage" aria-label="Website build demo">
+  <div class="dev">
+    <div class="tbar"><i></i><i></i><i></i><span>~/clients/hillside-cafe/index.html</span></div>
+<pre class="code"><span class="ln">1</span><span class="c">&lt;!-- hero section --&gt;</span>
+<span class="ln">2</span><span class="t">&lt;section</span> <span class="a">class</span>=<span class="v">"hero"</span><span class="t">&gt;</span>
+<span class="ln">3</span>  <span class="t">&lt;h1&gt;</span>Coffee worth the climb<span class="t">&lt;/h1&gt;</span>
+<span class="ln">4</span>  <span class="t">&lt;p&gt;</span>Fresh brews in Munnar<span class="t">&lt;/p&gt;</span>
+<span class="ln">5</span>  <span class="t">&lt;a</span> <span class="a">href</span>=<span class="v">"#menu"</span><span class="t">&gt;</span>See the menu<span class="t">&lt;/a&gt;</span>
+<span class="ln">6</span><span class="t">&lt;/section&gt;</span>
+<span class="ln">7</span>
+<span class="ln">8</span><span class="p">.hero</span> {
+<span class="ln">9</span>  <span class="a">display</span>: <span class="v">grid</span>;
+<span class="ln">10</span>  <span class="a">background</span>: <span class="v">#2d5b3f</span>;
+<span class="ln">11</span>  <span class="a">padding</span>: <span class="v">clamp(16px, 4vw, 48px)</span>;
+<span class="ln">12</span>}
+<span class="ln">13</span><span class="p">@media</span> (<span class="a">max-width</span>: <span class="v">600px</span>) {
+<span class="ln">14</span>  <span class="p">.hero</span> { <span class="a">text-align</span>: <span class="v">center</span> }
+<span class="ln">15</span>}</pre>
+    <div class="prev">
+      <div class="url">hillside-cafe.github.io</div>
+      <div class="site">
+        <div class="snav"><span>Hillside Café</span><span>Menu · Visit · Order</span></div>
+        <div class="shero">
+          <div><h3>Coffee worth the climb</h3><p>Fresh brews in Munnar</p><b>See the menu</b></div>
+          <svg viewBox="0 0 160 140" aria-hidden="true"><ellipse cx="80" cy="128" rx="58" ry="8" fill="#1f4430"/><path d="M34 56h86l-8 62a10 10 0 0 1-10 9H52a10 10 0 0 1-10-9z" fill="#fff8ea"/><path d="M34 56h86l-2 14H36z" fill="#e6dcc6"/><path d="M120 66c22 0 22 30 0 30" fill="none" stroke="#fff8ea" stroke-width="9"/><path d="M62 44c-6-10 6-14 0-26M80 44c-6-10 6-14 0-26M98 44c-6-10 6-14 0-26" fill="none" stroke="#ffcf5c" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
       </div>
-      <div><span class="dim">$</span> <span class="cur"></span></div>
     </div>
   </div>
-  <div class="note">Sample output with made-up businesses, showing the kind of lead list I deliver.</div>
+  <div class="note">Sample client site with a made-up café, showing how I build: hand-written code, live preview, mobile-ready.</div>
 </section>
 <div class="ruler" aria-hidden="true"></div>
 
@@ -119,14 +141,14 @@ nav a.cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:9px
 @media(max-width:900px){.svc{grid-template-columns:1fr}}
 </style>
 <section class="band" id="services"><div class="wrap">
-  <div class="head"><h2>What I can do for you</h2><p>Small, clear jobs done properly. You get clean files, a short note on how it works, and a fix if something breaks.</p></div>
+  <div class="head"><h2>Websites I build</h2><p>Hand-coded, quick to load and easy to update. You get the live site, the source files and help putting it on your own domain.</p></div>
   <div class="svc">
-    <article><span class="tag">Most asked</span><h3>Web scraping & lead lists</h3><p>Business directories, listings and public pages turned into a tidy spreadsheet.</p>
-      <ul><li>Names, phones, areas, ratings, websites</li><li>Deduplicated CSV or Excel</li><li>Re-runnable script if you want updates</li></ul></article>
-    <article><span class="tag">Save hours</span><h3>Python automation</h3><p>Boring repeat tasks handed to a script.</p>
-      <ul><li>File renaming, sorting and merging</li><li>Excel / CSV cleanup and reports</li><li>Simple bots and scheduled jobs</li></ul></article>
-    <article><span class="tag">AI work</span><h3>AI training & evaluation</h3><p>Careful human judgement for AI teams.</p>
-      <ul><li>Rating and comparing model responses</li><li>Fact-checking and data annotation</li><li>Python and code-related tasks</li></ul></article>
+    <article><span class="tag">Most asked</span><h3>Business & landing pages</h3><p>A clean one-page or multi-page site for a shop, café, clinic, tutor or event.</p>
+      <ul><li>Responsive on every phone and laptop</li><li>Contact, WhatsApp, maps and menu sections</li><li>Hosted free on GitHub Pages, custom domain ready</li></ul></article>
+    <article><span class="tag">Stand out</span><h3>Portfolio & personal sites</h3><p>Sites for students, creators and freelancers, plus animated gift sites.</p>
+      <ul><li>Custom design, no templates</li><li>Scroll and entrance animations</li><li>Light and dark mode</li></ul></article>
+    <article><span class="tag">Also</span><h3>Web scraping & automation</h3><p>Python tools that collect data or take repeat work off your hands.</p>
+      <ul><li>Lead lists from business directories</li><li>CSV / Excel cleanup and reports</li><li>Scripts you can re-run any time</li></ul></article>
   </div>
 </div></section>
 
@@ -145,22 +167,8 @@ nav a.cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:9px
 @media(max-width:760px){.proj{grid-template-columns:1fr}}
 </style>
 <section class="band" id="work"><div class="wrap">
-  <div class="head"><h2>Things I've built</h2><p>Real projects, shipped and in use.</p></div>
+  <div class="head"><h2>Things I've built</h2><p>Real sites and apps, shipped and live.</p></div>
   <div class="proj">
-    <article class="p">
-      <div class="art" style="background:var(--or)"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <circle cx="200" cy="150" r="120" fill="#1a1a1a"/><circle cx="200" cy="150" r="96" fill="#ffe28a"/>
-        <g id="wheel"></g><circle cx="200" cy="150" r="22" fill="#1a1a1a"/><path d="M200 18l10 20h-20z" fill="#fff"/></svg></div>
-      <div class="tx"><span class="live">● Live on Embarko</span><h3>PYQ Roulette</h3>
-        <p>A study app that serves up previous-year exam questions at random, so revision feels less like a chore. My entry for the Embarko Student Challenge, built and deployed end to end.</p>
-        <div class="stack"><span>JavaScript</span><span>Web app</span><span>Deployment</span></div></div>
-    </article>
-    <article class="p">
-      <div class="art" style="background:#141414"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="grid"></svg></div>
-      <div class="tx"><h3>Directory lead scraper</h3>
-        <p>Pulls business listings for any city and category into a clean, deduplicated spreadsheet. It's the engine behind my lead-list service.</p>
-        <div class="stack"><span>Python</span><span>Requests / BeautifulSoup</span><span>pandas</span></div></div>
-    </article>
     <article class="p">
       <div class="art" style="background:var(--yel)"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <rect x="70" y="24" width="260" height="150" rx="10" fill="#1a1a1a"/><rect x="82" y="44" width="236" height="130" fill="#fff"/>
@@ -169,16 +177,32 @@ nav a.cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:9px
         <rect x="100" y="62" width="110" height="10" rx="5" fill="#fff"/><rect x="100" y="80" width="70" height="7" rx="3.5" fill="#ffd2c4"/>
         <rect x="100" y="114" width="60" height="40" rx="4" fill="#eee"/><rect x="170" y="114" width="60" height="40" rx="4" fill="#eee"/><rect x="240" y="114" width="60" height="40" rx="4" fill="#eee"/></svg></div>
       <div class="tx"><h3>Custom animated websites</h3>
-        <p>Personal, cinematic one-page sites built as gifts, with scroll animations and custom styling, hosted free on GitHub Pages.</p>
-        <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div></div>
+        <p>Personal, cinematic one-page sites built as gifts, with scroll animations, custom layouts and styling, hosted free on GitHub Pages.</p>
+        <div class="stack"><span>HTML</span><span>CSS animations</span><span>JavaScript</span><span>GitHub Pages</span></div></div>
     </article>
     <article class="p">
-      <div class="art" style="background:#1a1a1a"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <rect x="120" y="30" width="160" height="96" rx="20" fill="#ff5b2e"/><path d="M186 58v40l36-20z" fill="#fff"/>
-        <rect x="0" y="134" width="400" height="16" fill="#ffe28a"/><g fill="#1a1a1a" id="ticks"></g></svg></div>
-      <div class="tx"><h3>Explainer video pipeline</h3>
-        <p>Full production for educational videos: research, script, voiceover, timestamped transcript and 2D doodle-style visuals. Example: "Why Your Brain Still Thinks You're Being Hunted".</p>
-        <div class="stack"><span>Scripting</span><span>Voiceover</span><span>Editing</span></div></div>
+      <div class="art" style="background:#141414"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect x="40" y="30" width="220" height="140" rx="10" fill="#fff"/><rect x="40" y="30" width="220" height="40" rx="10" fill="#ff5b2e"/><rect x="40" y="58" width="220" height="12" fill="#ff5b2e"/>
+        <rect x="56" y="84" width="120" height="12" rx="6" fill="#1a1a1a"/><rect x="56" y="104" width="180" height="40" rx="6" fill="#1a1a1a"/>
+        <rect x="290" y="44" width="72" height="126" rx="12" fill="#fff"/><rect x="290" y="44" width="72" height="30" rx="12" fill="#ff5b2e"/><rect x="290" y="62" width="72" height="12" fill="#ff5b2e"/>
+        <rect x="300" y="84" width="40" height="8" rx="4" fill="#1a1a1a"/><rect x="300" y="100" width="52" height="30" rx="5" fill="#1a1a1a"/></svg></div>
+      <div class="tx"><span class="live">● Live at rulaaaa-idk.github.io</span><h3>This portfolio</h3>
+        <p>Designed and coded from scratch as one HTML file: responsive grid layouts, light and dark themes, SVG illustrations and a sticky nav. No framework, no build step.</p>
+        <div class="stack"><span>HTML</span><span>CSS Grid</span><span>SVG</span><span>Vanilla JS</span></div></div>
+    </article>
+    <article class="p">
+      <div class="art" style="background:var(--or)"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle cx="200" cy="150" r="120" fill="#1a1a1a"/><circle cx="200" cy="150" r="96" fill="#ffe28a"/>
+        <g id="wheel"></g><circle cx="200" cy="150" r="22" fill="#1a1a1a"/><path d="M200 18l10 20h-20z" fill="#fff"/></svg></div>
+      <div class="tx"><span class="live">● Live on Embarko</span><h3>PYQ Roulette</h3>
+        <p>A study web app that serves up previous-year exam questions at random, so revision feels less like a chore. My entry for the Embarko Student Challenge, built and deployed end to end.</p>
+        <div class="stack"><span>JavaScript</span><span>Web app</span><span>Deployment</span></div></div>
+    </article>
+    <article class="p">
+      <div class="art" style="background:#1a1a1a"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="grid"></svg></div>
+      <div class="tx"><h3>Directory lead scraper</h3>
+        <p>Pulls business listings for any city and category into a clean, deduplicated spreadsheet. Handy when a client's new site needs a launch contact list too.</p>
+        <div class="stack"><span>Python</span><span>Requests / BeautifulSoup</span><span>pandas</span></div></div>
     </article>
   </div>
 </div></section>
@@ -212,12 +236,12 @@ nav a.cta{background:var(--ink);color:var(--bg);text-decoration:none;padding:9px
 @media(max-width:480px){.sk{grid-template-columns:1fr}}
 </style>
 <section class="band" id="skills"><div class="wrap">
-  <h2>Toolbox</h2>
+  <h2>Skills</h2>
   <div class="sk">
-    <div><h3>Code</h3><ul><li>Python <em>· main language</em></li><li>JavaScript</li><li>HTML & CSS</li><li>RISC-V assembly <em>· learning</em></li></ul></div>
-    <div><h3>Data</h3><ul><li>Web scraping</li><li>pandas, CSV & Excel</li><li>Apache Cassandra</li><li>Data cleaning</li></ul></div>
-    <div><h3>Tools</h3><ul><li>Git & GitHub Pages</li><li>MATLAB / Simulink</li><li>AI assistants for research</li><li>Video editing</li></ul></div>
-    <div><h3>Working style</h3><ul><li>Clear updates</li><li>Fast turnaround</li><li>~10 hrs/week available</li><li>Fluent English</li></ul></div>
+    <div><h3>Frontend</h3><ul><li>HTML5 <em>· semantic markup</em></li><li>CSS <em>· Grid, Flexbox</em></li><li>CSS animations & transitions</li><li>JavaScript <em>· DOM, events</em></li><li>SVG graphics</li></ul></div>
+    <div><h3>Design</h3><ul><li>Responsive, mobile-first layouts</li><li>Light & dark themes</li><li>Typography & colour</li><li>Google Fonts</li><li>UI layout from scratch</li></ul></div>
+    <div><h3>Ship it</h3><ul><li>Git & GitHub</li><li>GitHub Pages hosting</li><li>Deploying web apps <em>· Embarko</em></li><li>Custom domain setup</li><li>AI tools for faster builds</li></ul></div>
+    <div><h3>Also</h3><ul><li>Python <em>· scraping, automation</em></li><li>pandas, CSV & Excel</li><li>Apache Cassandra</li><li>Video editing</li><li>~10 hrs/week available</li></ul></div>
   </div>
 </div></section>
 
@@ -235,8 +259,8 @@ footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;
 @media(max-width:760px){.ct{grid-template-columns:1fr}}
 </style>
 <section class="band" id="contact"><div class="wrap ct">
-  <div><h2>Got a list to build or a task to automate?</h2>
-    <p>Tell me what you need in a line or two. I'll reply with how I'd do it, a price and a delivery date.</p></div>
+  <div><h2>Need a website? Let's build it.</h2>
+    <p>Tell me about your business or idea in a line or two. I'll reply with a plan, a price and a delivery date.</p></div>
   <div>
     <div class="links">
       <a href="mailto:rajrishin33@gmail.com"><span>Email</span><span>rajrishin33@gmail.com</span></a>
@@ -250,16 +274,6 @@ footer{padding:20px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;
 
 <script>
 {
-const leads=[
- ["Smile Arc Dental","Kakkanad","+91 98470 xx214","4.7","smilearc.in"],
- ["Pearl Line Clinic","Edappally","+91 94460 xx881","4.5","—"],
- ["Bright Tooth Care","Vyttila","+91 98950 xx302","4.8","brighttooth.co"],
- ["Kochi Dental Studio","Panampilly Nagar","+91 81290 xx577","4.6","kochidental.in"],
- ["Molar & More","Palarivattom","+91 70120 xx049","4.3","—"]
-];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById('rows').innerHTML=leads.map((r,i)=>`<tr style="animation-delay:${.25+i*.18}s">${r.map((c,j)=>`<td${j===3?' class="n"':''}>${esc(c)}${j===3?' ★':''}</td>`).join('')}</tr>`).join('');
-
 const vids=[["Most-watched video",83000],["Second most-watched",70000]];
 const mx=90000;
 document.getElementById('bars').innerHTML=vids.map(([n,v])=>`<div class="bar"><div class="lb"><span>${n}</span><span>${(v/1000).toFixed(0)}K views</span></div><div class="tr"><div class="fl" style="width:${v/mx*100}%"></div></div></div>`).join('')+'<small>Approximate view counts for the two top videos on the channel.</small>';
@@ -271,8 +285,6 @@ let g='',s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
 for(let r=0;r<6;r++)for(let c=0;c<10;c++){const x=14+c*38,y=12+r*22,wd=18+rnd()*14;g+=`<rect x="${x}" y="${y}" width="${wd}" height="8" rx="4" fill="${r===0?'#ffe28a':(rnd()<.12?'#ff5b2e':'#3a3a3a')}"/>`;}
 document.getElementById('grid').innerHTML=g;
 
-let t='';for(let i=0;i<=400;i+=10)t+=`<rect x="${i}" y="134" width="1.5" height="${i%50===0?10:5}"/>`;
-document.getElementById('ticks').innerHTML=t;
 }
 </script>
 </body>
