@@ -2,14 +2,15 @@
 
 Live site: **https://rulaaaa-idk.github.io**
 
-My personal portfolio. I'm a B.Tech CSE student (Kerala, class of 2028) who builds Python scrapers and automation tools, makes small web apps, and runs the YouTube channel **Ruler Explains**.
+My personal portfolio. I'm a web developer and B.Tech CSE student (Kerala, class of 2028). I design and hand-code responsive websites for small businesses, creators and students, and I also build Python scraping and automation tools.
 
 ## What's on the site
 
-- **Services**: web scraping & lead lists, Python automation, AI training & evaluation
-- **Projects**: PYQ Roulette (live on Embarko), a directory lead scraper, custom animated websites, an explainer video pipeline
+- **Services**: business & landing pages, portfolio & personal sites, plus web scraping & automation
+- **Projects**: custom animated websites, this portfolio, PYQ Roulette (live on Embarko), a directory lead scraper
 - **Channel**: Ruler Explains, with two videos past 70K views
-- **Skills** and **contact** links
+- **Skills**: HTML, CSS (Grid, Flexbox, animations), JavaScript, SVG, responsive design, Git & GitHub Pages, Python
+- **Contact** links
 
 ## Tech
 
